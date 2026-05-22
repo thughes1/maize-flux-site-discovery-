@@ -1,0 +1,6 @@
+google_drive_root: "/Users/thughes/Library/CloudStorage/GoogleDrive-thughes3@sheffield.ac.uk/My\ Drive/maize_flux_data"
+
+raw_data: "raw"
+processed_data: "processed"
+rasters: "rasters"
+outputs: "outputs"

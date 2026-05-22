@@ -1,0 +1,20 @@
+# python
+__pycache__/
+*.pyc
+
+# notebooks
+.ipynb_checkpoints/
+
+# scientific data
+*.tif
+*.nc
+*.h5
+*.grib
+*.parquet
+
+# models
+*.pt
+*.pth
+
+# macOS
+.DS_Store
